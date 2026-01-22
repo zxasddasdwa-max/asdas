@@ -11,7 +11,7 @@ local Camera = workspace.CurrentCamera
 local flingEnabled = false
 local Settings = {
     BindKey = "Q",  -- бинд для грабов
-    AimTime = 0.085  -- время наведения 
+    AimTime = 0.09  -- время наведения 
 }
 
 local isClicking = false
